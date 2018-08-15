@@ -207,10 +207,11 @@ Broadcasted to users that joined the game.
 
 ```
 {
-  type: string, // move, pass, resign, illegal, atari or capture
+  type: string, // move, pass, resign, illegal
   player: string, // white or black,
-  stones: 0, // number of stones affected when `atari` or `capture` event
-  captured: [ // list of stones that has been captured in case of `capture` event
+  whiteAtari: number,
+  blackAtari: number,
+  captured: [ // list of stones that has been captured
    { x, y }
   ]
 }
